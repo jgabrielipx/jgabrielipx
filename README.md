@@ -11,7 +11,7 @@
 
 ## Sobre mim
 
-Estudo **Engenharia de Software na UDF** (2º semestre) e estou construindo minha base em **desenvolvimento web** e **lógica de programação**. Aprendo fazendo: cada projeto abaixo tem código aberto.
+Estudo **Engenharia de Software no Centro Universitário do Distrito Federal (UDF)** (3º semestre) e estou construindo minha base em **desenvolvimento web** e **lógica de programação**. Aprendo fazendo: cada projeto abaixo tem código aberto.
 
 **Objetivo:** conquistar uma oportunidade de **estágio em TI**.
 
@@ -21,6 +21,7 @@ Estudo **Engenharia de Software na UDF** (2º semestre) e estou construindo minh
 
 - Praticando JavaScript em aplicações web
 - Resolvendo problemas de lógica com Python
+- Estudando fundamentos de SQL e programação orientada a objetos (POO)
 - Aprendendo Git e GitHub na prática, com trabalhos em grupo
 
 ## Tecnologias
@@ -29,6 +30,7 @@ Estudo **Engenharia de Software na UDF** (2º semestre) e estou construindo minh
 ![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![HTML](https://img.shields.io/badge/HTML-0d1117?style=for-the-badge&logo=html5&logoColor=E34F26)
 ![CSS](https://img.shields.io/badge/CSS-0d1117?style=for-the-badge&logo=css3&logoColor=1572B6)
+![SQL](https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-0d1117?style=for-the-badge&logo=bootstrap&logoColor=7952B3)
 ![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
 ![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white)
@@ -41,7 +43,7 @@ Estudo **Engenharia de Software na UDF** (2º semestre) e estou construindo minh
 | **Controle de Gastos** | Aplicação web para controle de despesas pessoais | JavaScript | [Código](https://github.com/jgabrielipx/controle-de-gastos) |
 | **Algoritmo de Kaprekar** | Implementação da Constante de Kaprekar (6174) | Python | [Código](https://github.com/jgabrielipx/kaprekar-algoritmo) |
 | **Desafio Colaborativo Git** | Calculadora de média feita em grupo (3 contribuidores, 9 branches, conflito resolvido) | HTML, CSS, JS | [Código](https://github.com/jgabrielipx/desafio-colaborativo-git) |
-| **Site Biográfico** | Site biográfico pessoal (com informações e contatos) | CSS, HTML, JavaScript | [Código](https://github.com/jgabrielipx/site-biografico) |
+| **Site Biográfico** | Site biográfico pessoal (com informações e contatos) | CSS, HTML, JavaScript | [Código](https://github.com/jgabrielipx/site-biografico) · [Site](https://jgabrielipx.github.io/site-biografico/) |
 <!-- Descomente quando o repositório existir e troque NOME-DO-REPO:
 | **Site biográfico** | Portfólio pessoal com modo escuro (padrão) e claro | HTML, CSS, JS | [Código](https://github.com/jgabrielipx/NOME-DO-REPO) · [Demo](https://jgabrielipx.github.io/NOME-DO-REPO) |
 | **Datas Comemorativas de Outubro** | Site sobre o Dia Mundial dos Animais e da Natureza, com 7 componentes | HTML, Bootstrap | [Código](https://github.com/jgabrielipx/NOME-DO-REPO) · [Demo](https://jgabrielipx.github.io/NOME-DO-REPO) |
